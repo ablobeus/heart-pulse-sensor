@@ -76,3 +76,16 @@ Open **Tools → Serial Plotter** to see the heartbeat waveform.
 J1 pins: `+` = 5 V (or 3.3 V), `S` = A0, `-` = GND.
 
 > Hobby and educational project only. It is not a medical device.
+
+## 3D-printed case (`case/`)
+![case](case/case_closed.png)
+
+A two-part case, 54.8 x 40.8 x 21.8 mm: a black base and a lid.
+- `case_base.stl` and `case_lid_print_orientation.stl` are ready to slice. Print both flat side down with **no supports**. PLA or PETG, 0.2 mm layers, 3 walls.
+- `case_base.step` and `case_lid.step` are editable solids for Onshape or Fusion (**Import** them).
+  `case_assembly.step` contains the case with the PCB inside.
+- The board rests on a ledge with 3 mm of room for solder joints underneath. The lid's skirt clamps it in place, so no screws are needed.
+- **D1 and Q1:** solder them on long legs, so their tops sit flush in the finger dip on the lid (about 15 mm above the board).
+  The lid material between the two holes blocks stray light.
+- A slot over J1 lets Dupont jumpers plug straight in. A window shows the gold SULTAN logo.
+- The case was generated with CadQuery: `python case/gen_case.py`.
