@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/0e3e624a-7a18-4deb-a984-e3484c7e3bea?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Heart Pulse Sensor (KiCad 10)
 
 ![3D render](out/pcb_3d.png)
