@@ -1,0 +1,11 @@
+# KiCad local/temporary files
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+.history/
+fp-info-cache
+*.bak
+__pycache__/
+# old copy saved by KiCad before the logo rebuild
+out/heart_sensor_saved_by_kicad_1437.kicad_pcb

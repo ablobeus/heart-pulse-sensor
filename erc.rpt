@@ -1,0 +1,21 @@
+ERC report (2026-12-01T00:42:09, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'MCP6002-xP' doesn't match copy in library 'Amplifier_Operational'
+    ; warning
+    @(111.76 mm, 63.50 mm): Symbol U1 [MCP6002-xP]
+[lib_symbol_mismatch]: Symbol 'MCP6002-xP' doesn't match copy in library 'Amplifier_Operational'
+    ; warning
+    @(111.76 mm, 91.44 mm): Symbol U1 [MCP6002-xP]
+[lib_symbol_mismatch]: Symbol 'MCP6002-xP' doesn't match copy in library 'Amplifier_Operational'
+    ; warning
+    @(175.26 mm, 91.44 mm): Symbol U1 [MCP6002-xP]
+
+ ** ERC messages: 3  Errors 0  Warnings 3
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
